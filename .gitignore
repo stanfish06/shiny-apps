@@ -1,0 +1,8 @@
+paste3/
+*.h5ad
+*.ipynb
+*.h5Seurat
+*.csv
+*.rds
+*.dcf
+*.loom
